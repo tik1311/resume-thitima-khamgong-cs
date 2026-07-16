@@ -290,8 +290,10 @@ footer span{color:var(--pink)}
 
 /* shimmering gradient headings */
 .grad-text{
-  background:linear-gradient(100deg,var(--pink),var(--coral),var(--pink));
+  background-image:linear-gradient(100deg,var(--pink),var(--coral),var(--pink));
   background-size:220% auto;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
   animation:shimmer 6s linear infinite;
 }
 
