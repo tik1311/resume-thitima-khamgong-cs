@@ -49,14 +49,6 @@ export default function Home() {
               <b><Counter to={2} delay={480} /></b>
               <small>Flagship Projects</small>
             </div>
-            <div className="stat">
-              <b><Counter to={700} suffix="+" delay={600} duration={1800} /></b>
-              <small>Files Shipped</small>
-            </div>
-            <div className="stat">
-              <b><Counter to={1} prefix="#" delay={720} /></b>
-              <small>Best Paper 2025</small>
-            </div>
           </div>
         </div>
 
