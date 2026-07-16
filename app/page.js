@@ -1,6 +1,7 @@
 import Nav from "./components/Nav";
 import ScrollReveal from "./components/ScrollReveal";
 import TechTag from "./components/TechTag";
+import Counter from "./components/Counter";
 import { SiHuggingface, SiNextdotjs } from "react-icons/si";
 import { FaGithub } from "react-icons/fa";
 import {
@@ -39,6 +40,24 @@ export default function Home() {
             </a>
             <a className="btn btn-ghost" href="#contact">Get in Touch</a>
           </div>
+          <div className="stats">
+            <div className="stat">
+              <b><Counter to={3} suffix="+" /></b>
+              <small>Years Experience</small>
+            </div>
+            <div className="stat">
+              <b><Counter to={2} delay={480} /></b>
+              <small>Flagship Projects</small>
+            </div>
+            <div className="stat">
+              <b><Counter to={700} suffix="+" delay={600} duration={1800} /></b>
+              <small>Files Shipped</small>
+            </div>
+            <div className="stat">
+              <b><Counter to={1} prefix="#" delay={720} /></b>
+              <small>Best Paper 2025</small>
+            </div>
+          </div>
         </div>
 
         <div className="hero-visual reveal show">
@@ -59,30 +78,32 @@ export default function Home() {
       <section id="education">
         <div className="sec-head reveal">
           <span className="kicker">Background</span>
-          <h2>Education &amp; Achievements</h2>
+          <h2>Education</h2>
         </div>
         <div className="edu-wrap">
           <div className="edu-item reveal">
             <div className="dot"><LuGraduationCap aria-hidden="true" /></div>
             <div>
-              <h3>M.Sc. Computer Science — Independent Research Track</h3>
+              <h3>
+                Bachelor of Science in Computer Science
+                <span className="edu-year">2022</span>
+              </h3>
               <div className="place">
-                Kasetsart University · Faculty of Science, Dept. of Computer Science
+                Kasetsart University, Sriracha Campus · Faculty of Science, Dept. of
+                Computer Science
               </div>
-              <p>
-                Research focus on cross-lingual NLP and transfer learning for
-                low-resource languages.
-              </p>
             </div>
           </div>
           <div className="edu-item reveal">
-            <div className="dot"><LuTrophy aria-hidden="true" /></div>
+            <div className="dot"><LuGraduationCap aria-hidden="true" /></div>
             <div>
-              <h3>Best Paper Award — NCCIT 2025</h3>
+              <h3>
+                Master of Science in Computer Science — Independent Research Track
+                <span className="edu-year">2026</span>
+              </h3>
               <div className="place">
-                21st National Conference on Computing and Information Technology
+                Kasetsart University · Faculty of Science, Dept. of Computer Science
               </div>
-              <p>Awarded for the cross-lingual depression-detection research project.</p>
             </div>
           </div>
         </div>
@@ -254,7 +275,7 @@ export default function Home() {
       </section>
 
       {/* CONTACT */}
-      <section id="contact">
+      <section id="contact" className="on-light">
         <div className="reveal">
           <span
             className="kicker"
@@ -293,7 +314,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer>
+      <footer className="on-light">
         © 2026 Thitima Khamgong · Built with <span>♥</span> &amp; code
       </footer>
 
