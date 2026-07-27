@@ -1,20 +1,20 @@
-import Nav from "./components/Nav";
-import ScrollReveal from "./components/ScrollReveal";
-import TechTag from "./components/TechTag";
-import Counter from "./components/Counter";
-import { SiHuggingface, SiNextdotjs } from "react-icons/si";
-import { FaGithub } from "react-icons/fa";
+import { FaGithub } from 'react-icons/fa';
 import {
-  LuBrain,
-  LuCode,
-  LuLayers,
-  LuShieldCheck,
-  LuGraduationCap,
-  LuTrophy,
-  LuMail,
   LuArrowRight,
   LuArrowUp,
-} from "react-icons/lu";
+  LuBrain,
+  LuCode,
+  LuGraduationCap,
+  LuLayers,
+  LuMail,
+  LuShieldCheck,
+  LuTrophy,
+} from 'react-icons/lu';
+import { SiHuggingface, SiNextdotjs } from 'react-icons/si';
+import Counter from './components/Counter';
+import Nav from './components/Nav';
+import ScrollReveal from './components/ScrollReveal';
+import TechTag from './components/TechTag';
 
 export default function Home() {
   return (
@@ -24,29 +24,37 @@ export default function Home() {
       {/* HERO */}
       <header className="hero" id="home">
         <div className="reveal show">
-          <span className="hero-eyebrow">Computer Science Graduate · 3 Years Experience</span>
+          <span className="hero-eyebrow">
+            Computer Science Graduate · 3 Years Experience
+          </span>
           <h1>
             Hi, I&apos;m Thitima —<br />
             <span className="grad-text">IT Solutions Developer</span>
           </h1>
           <p className="lead">
-            I build things across two worlds: award-winning NLP / machine-learning
-            research and production-grade full-stack systems used by real
-            organizations.
+            I build things across two worlds: award-winning NLP /
+            machine-learning research and production-grade full-stack systems
+            used by real organizations.
           </p>
           <div className="cta-row">
             <a className="btn btn-primary" href="#projects">
               View My Work <LuArrowRight aria-hidden="true" />
             </a>
-            <a className="btn btn-ghost" href="#contact">Get in Touch</a>
+            <a className="btn btn-ghost" href="#contact">
+              Get in Touch
+            </a>
           </div>
           <div className="stats">
             <div className="stat">
-              <b><Counter to={3} suffix="+" /></b>
+              <b>
+                <Counter to={3} suffix="+" />
+              </b>
               <small>Years Experience</small>
             </div>
             <div className="stat">
-              <b><Counter to={2} delay={480} /></b>
+              <b>
+                <Counter to={2} delay={480} />
+              </b>
               <small>Flagship Projects</small>
             </div>
           </div>
@@ -74,27 +82,33 @@ export default function Home() {
         </div>
         <div className="edu-wrap">
           <div className="edu-item reveal">
-            <div className="dot"><LuGraduationCap aria-hidden="true" /></div>
+            <div className="dot">
+              <LuGraduationCap aria-hidden="true" />
+            </div>
             <div>
               <h3>
                 Bachelor of Science in Computer Science
                 <span className="edu-year">2022</span>
               </h3>
               <div className="place">
-                Kasetsart University, Sriracha Campus · Faculty of Science, Dept. of
-                Computer Science
+                Kasetsart University, Sriracha Campus · Faculty of Science,
+                Dept. of Computer Science
               </div>
             </div>
           </div>
           <div className="edu-item reveal">
-            <div className="dot"><LuGraduationCap aria-hidden="true" /></div>
+            <div className="dot">
+              <LuGraduationCap aria-hidden="true" />
+            </div>
             <div>
               <h3>
-                Master of Science in Computer Science — Independent Research Track
+                Master of Science in Computer Science — Independent Research
+                Track
                 <span className="edu-year">2026</span>
               </h3>
               <div className="place">
-                Kasetsart University · Faculty of Science, Dept. of Computer Science
+                Kasetsart University · Faculty of Science, Dept. of Computer
+                Science
               </div>
             </div>
           </div>
@@ -110,27 +124,44 @@ export default function Home() {
         <div className="about-grid">
           <div className="reveal">
             <p>
-              Computer Science graduate (Master&apos;s / Independent Research track,{" "}
-              <strong>Kasetsart University</strong>, Faculty of Science, Dept. of
-              Computer Science) with hands-on experience spanning NLP /
+              Computer Science graduate (Master&apos;s / Independent Research
+              track, <strong>Kasetsart University</strong>, Faculty of Science,
+              Dept. of Computer Science) with hands-on experience spanning NLP /
               Machine-Learning research and full-stack enterprise software
               engineering.
             </p>
             <p>
-              I delivered an{" "}
-              <strong>award-winning cross-lingual depression-detection model</strong>{" "}
-              (Best Paper, NCCIT 2025) and independently architected a{" "}
-              <strong>production HR performance-management platform</strong> used by
-              a real institution — demonstrating both research depth and the ability
-              to ship complex, secure software end-to-end.
+              I delivered an{' '}
+              <strong>
+                award-winning cross-lingual depression-detection model
+              </strong>{' '}
+              (Best Paper, NCCIT 2025) and independently architected a{' '}
+              <strong>production HR performance-management platform</strong>{' '}
+              used by a real institution — demonstrating both research depth and
+              the ability to ship complex, secure software end-to-end.
             </p>
           </div>
           <div className="info-card reveal">
-            <div className="row"><span>Name</span><b>Thitima Khamgong</b></div>
-            <div className="row"><span>Position</span><b>IT Solutions Developer</b></div>
-            <div className="row"><span>Experience</span><b>3 Years</b></div>
-            <div className="row"><span>University</span><b>Kasetsart Univ.</b></div>
-            <div className="row"><span>Award</span><b className="accent">NCCIT 2025</b></div>
+            <div className="row">
+              <span>Name</span>
+              <b>Thitima Khamgong</b>
+            </div>
+            <div className="row">
+              <span>Position</span>
+              <b>IT Solutions Developer</b>
+            </div>
+            <div className="row">
+              <span>Experience</span>
+              <b>3 Years</b>
+            </div>
+            <div className="row">
+              <span>University</span>
+              <b>Kasetsart Univ.</b>
+            </div>
+            <div className="row">
+              <span>Award</span>
+              <b className="accent">NCCIT 2025</b>
+            </div>
             <div className="row">
               <span>GitHub</span>
               <b>
@@ -153,7 +184,9 @@ export default function Home() {
         <div className="sec-head reveal">
           <span className="kicker">Featured Work</span>
           <h2>Flagship Projects</h2>
-          <p>Two projects that define my range — from research to production.</p>
+          <p>
+            Two projects that define my range — from research to production.
+          </p>
         </div>
 
         {/* Project 1 */}
@@ -170,30 +203,51 @@ export default function Home() {
               Independent NLP Research · Kasetsart University
             </div>
             <p>
-              A cross-lingual NLP pipeline that transfers knowledge from abundant
-              English mental-health data to low-resource Thai social-media text for
-              depression detection.
+              A cross-lingual NLP pipeline that transfers knowledge from
+              abundant English mental-health data to low-resource Thai
+              social-media text for depression detection.
             </p>
             <ul className="feat-list">
-              <li>Compared two cross-lingual strategies: translate-then-finetune vs. language-agnostic embeddings.</li>
-              <li>Benchmarked 4 transformers (PhayaThaiBERT, WangchanBERTa, SimCSE+RoBERTa, LaBSE).</li>
-              <li>Proved LLM translation (Qwen2.5-72B) beats traditional NMT (NLLB-200) downstream.</li>
-              <li>Best pipeline: Qwen translation → PhayaThaiBERT fine-tuning, with class-imbalance handling.</li>
+              <li>
+                Compared two cross-lingual strategies: translate-then-finetune
+                vs. language-agnostic embeddings.
+              </li>
+              <li>
+                Benchmarked 4 transformers (PhayaThaiBERT, WangchanBERTa,
+                SimCSE+RoBERTa, LaBSE).
+              </li>
+              <li>
+                Proved LLM translation (Qwen2.5-72B) beats traditional NMT
+                (NLLB-200) downstream.
+              </li>
+              <li>
+                Best pipeline: Qwen translation → PhayaThaiBERT fine-tuning,
+                with class-imbalance handling.
+              </li>
             </ul>
             <div className="tags">
-              {["Python", "HuggingFace", "PyThaiNLP", "PhayaThaiBERT", "Qwen2.5-72B", "LaBSE"].map(
-                (t) => <TechTag key={t} label={t} />
-              )}
+              {[
+                'Python',
+                'HuggingFace',
+                'PyThaiNLP',
+                'PhayaThaiBERT',
+                'Qwen2.5-72B',
+                'LaBSE',
+              ].map(t => (
+                <TechTag key={t} label={t} />
+              ))}
             </div>
           </div>
           <div className="p-visual one">
-            <div className="big-emoji"><SiHuggingface aria-hidden="true" /></div>
-            <div className="float-chip" style={{ top: "18px", left: "18px" }}>
+            <div className="big-emoji">
+              <SiHuggingface aria-hidden="true" />
+            </div>
+            <div className="float-chip" style={{ top: '18px', left: '18px' }}>
               Thai ↔ English
             </div>
             <div
               className="float-chip"
-              style={{ bottom: "18px", right: "18px", color: "var(--yellow)" }}
+              style={{ bottom: '18px', right: '18px', color: 'var(--yellow)' }}
             >
               <LuTrophy aria-hidden="true" /> Best Paper
             </div>
@@ -203,14 +257,19 @@ export default function Home() {
         {/* Project 2 */}
         <article className="project reveal">
           <div className="p-visual two">
-            <div className="big-emoji"><SiNextdotjs aria-hidden="true" /></div>
+            <div className="big-emoji">
+              <SiNextdotjs aria-hidden="true" />
+            </div>
             <div
               className="float-chip"
-              style={{ top: "18px", right: "18px", color: "var(--yellow)" }}
+              style={{ top: '18px', right: '18px', color: 'var(--yellow)' }}
             >
               700+ files
             </div>
-            <div className="float-chip" style={{ bottom: "18px", left: "18px" }}>
+            <div
+              className="float-chip"
+              style={{ bottom: '18px', left: '18px' }}
+            >
               Next.js 16 · React 19
             </div>
           </div>
@@ -221,20 +280,42 @@ export default function Home() {
             <h3>Annual Performance Appraisal System</h3>
             <p>
               An independently architected, bilingual, multi-role HR platform
-              replacing a paper-based review process with secure multi-level approval
-              workflows, scoring rules, and reporting.
+              replacing a paper-based review process with secure multi-level
+              approval workflows, scoring rules, and reporting.
             </p>
             <ul className="feat-list">
-              <li>Fail-closed 5-role RBAC enforced via middleware across 40+ protected routes.</li>
-              <li>Approval-workflow state machine: 6 statuses, 3 configurable signature chains.</li>
-              <li>Multi-respondent scoring with &quot;highest-level-wins&quot; reconciliation + full audit history.</li>
-              <li>Server-side PDF (Puppeteer) &amp; Excel (ExcelJS) exports, SMTP retry queue, cron jobs.</li>
-              <li>PostgreSQL + Supabase RLS, Prisma (250+ models) — access control at the DB layer.</li>
+              <li>
+                Fail-closed 5-role RBAC enforced via middleware across 40+
+                protected routes.
+              </li>
+              <li>
+                Approval-workflow state machine: 6 statuses, 3 configurable
+                signature chains.
+              </li>
+              <li>
+                Multi-respondent scoring with &quot;highest-level-wins&quot;
+                reconciliation + full audit history.
+              </li>
+              <li>
+                Server-side PDF (Puppeteer) &amp; Excel (ExcelJS) exports, SMTP
+                retry queue, cron jobs.
+              </li>
+              <li>
+                PostgreSQL + Supabase RLS, Prisma (250+ models) — access control
+                at the DB layer.
+              </li>
             </ul>
             <div className="tags">
-              {["Next.js 16", "React 19", "TypeScript", "Prisma 7", "Supabase", "Recharts"].map(
-                (t) => <TechTag key={t} label={t} />
-              )}
+              {[
+                'Next.js 16',
+                'React 19',
+                'TypeScript',
+                'Prisma 7',
+                'Supabase',
+                'Recharts',
+              ].map(t => (
+                <TechTag key={t} label={t} />
+              ))}
             </div>
           </div>
         </article>
@@ -251,14 +332,18 @@ export default function Home() {
           </p>
         </div>
         <div className="skills-grid">
-          {SKILLS.map((s) => {
+          {SKILLS.map(s => {
             const Icon = s.icon;
             return (
               <div className="skill-card reveal" key={s.title}>
-                <div className="ico"><Icon aria-hidden="true" /></div>
+                <div className="ico">
+                  <Icon aria-hidden="true" />
+                </div>
                 <h3>{s.title}</h3>
                 <div className="tags">
-                  {s.tags.map((t) => <TechTag key={t} label={t} />)}
+                  {s.tags.map(t => (
+                    <TechTag key={t} label={t} />
+                  ))}
                 </div>
               </div>
             );
@@ -272,23 +357,24 @@ export default function Home() {
           <span
             className="kicker"
             style={{
-              color: "var(--coral)",
-              display: "block",
-              marginBottom: "14px",
-              letterSpacing: "3px",
+              color: 'var(--coral)',
+              display: 'block',
+              marginBottom: '14px',
+              letterSpacing: '3px',
             }}
           >
             Get In Touch
           </span>
           <h2>
-            Let&apos;s build something <span className="grad-text">great</span> together
+            Let&apos;s build something <span className="grad-text">great</span>{' '}
+            together
           </h2>
           <p>
             Open to research collaborations, engineering roles, and interesting
             problems worth solving.
           </p>
           <div className="contact-links">
-            <a className="btn btn-primary" href="mailto:tiktiktiktik711@gmail.com">
+            <a className="btn btn-primary" href="mailto:thitima235@gmail.com">
               <LuMail aria-hidden="true" /> Email Me
             </a>
             <a
@@ -318,44 +404,44 @@ export default function Home() {
 const SKILLS = [
   {
     icon: LuCode,
-    title: "Languages",
-    tags: ["Python", "TypeScript", "JavaScript", "SQL"],
+    title: 'Languages',
+    tags: ['Python', 'TypeScript', 'JavaScript', 'SQL'],
   },
   {
     icon: LuBrain,
-    title: "AI / ML / NLP",
+    title: 'AI / ML / NLP',
     tags: [
-      "HuggingFace Transformers",
-      "BERT fine-tuning",
-      "PhayaThaiBERT",
-      "WangchanBERTa",
-      "LLM translation (Qwen)",
-      "PyThaiNLP",
-      "Cross-lingual transfer",
-      "Class-imbalance handling",
+      'HuggingFace Transformers',
+      'BERT fine-tuning',
+      'PhayaThaiBERT',
+      'WangchanBERTa',
+      'LLM translation (Qwen)',
+      'PyThaiNLP',
+      'Cross-lingual transfer',
+      'Class-imbalance handling',
     ],
   },
   {
     icon: LuLayers,
-    title: "Full-Stack Web",
+    title: 'Full-Stack Web',
     tags: [
-      "Next.js (App Router)",
-      "React",
-      "Prisma",
-      "PostgreSQL",
-      "Supabase (Auth/RLS/Storage)",
-      "Tailwind CSS",
-      "Radix UI",
+      'Next.js (App Router)',
+      'React',
+      'Prisma',
+      'PostgreSQL',
+      'Supabase (Auth/RLS/Storage)',
+      'Tailwind CSS',
+      'Radix UI',
     ],
   },
   {
     icon: LuShieldCheck,
-    title: "System Design",
+    title: 'System Design',
     tags: [
-      "Role-based access control",
-      "Workflow state machines",
-      "Service-layer architecture",
-      "Fail-closed security design",
+      'Role-based access control',
+      'Workflow state machines',
+      'Service-layer architecture',
+      'Fail-closed security design',
     ],
   },
 ];
