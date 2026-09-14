@@ -10,8 +10,10 @@ import {
   LuShieldCheck,
   LuTrophy,
 } from 'react-icons/lu';
-import { SiHuggingface, SiNextdotjs } from 'react-icons/si';
+import Image from 'next/image';
 import Counter from './components/Counter';
+import nlpImg from './components/nlp.png';
+import pmsImg from './components/pms.png';
 import Nav from './components/Nav';
 import ScrollReveal from './components/ScrollReveal';
 import TechTag from './components/TechTag';
@@ -239,9 +241,14 @@ export default function Home() {
             </div>
           </div>
           <div className="p-visual one">
-            <div className="big-emoji">
-              <SiHuggingface aria-hidden="true" />
-            </div>
+            <Image
+              src={nlpImg}
+              alt="Cross-lingual depression detection pipeline: English dataset, Qwen and NLLB-200 translation, Thai transformers and LaBSE classifier"
+              fill
+              sizes="(max-width: 900px) 100vw, 50vw"
+              className="p-visual-img"
+              placeholder="blur"
+            />
             <div className="float-chip" style={{ top: '18px', left: '18px' }}>
               Thai ↔ English
             </div>
@@ -257,9 +264,14 @@ export default function Home() {
         {/* Project 2 */}
         <article className="project reveal">
           <div className="p-visual two">
-            <div className="big-emoji">
-              <SiNextdotjs aria-hidden="true" />
-            </div>
+            <Image
+              src={pmsImg}
+              alt="Annual Performance Appraisal System dashboard in dark and light themes"
+              fill
+              sizes="(max-width: 900px) 100vw, 50vw"
+              className="p-visual-img"
+              placeholder="blur"
+            />
             <div
               className="float-chip"
               style={{ top: '18px', right: '18px', color: 'var(--yellow)' }}

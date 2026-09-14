@@ -213,6 +213,7 @@ nav{
 }
 .p-visual.one{background:linear-gradient(150deg,var(--yellow) 10%,var(--coral) 100%)}
 .p-visual.two{background:linear-gradient(150deg,rgba(201,169,255,.5),rgba(255,150,190,.5));border:1px solid var(--glass-border)}
+.p-visual .p-visual-img{object-fit:cover}
 .p-visual .big-emoji{font-size:4rem;color:rgba(44,34,51,.82);display:flex}
 .p-visual .float-chip{
   position:absolute;display:inline-flex;align-items:center;gap:6px;
